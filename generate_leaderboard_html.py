@@ -1,7 +1,7 @@
 import pandas as pd
 
 # 🔧 CHOOSE METRIC HERE: "accuracy" or "f1"
-METRIC = "accuracy"   # change to "f1" when needed
+METRIC = "f1"   # change to "f1" when needed
 
 # Load CSV
 df = pd.read_csv("final_leaderboard.csv")
@@ -23,6 +23,7 @@ metric_col = "Accuracy" if METRIC.lower() == "accuracy" else "F1"
 
 # Sort by chosen metric
 df = df.sort_values(by=metric_col, ascending=False).reset_index(drop=True)
+
 
 # Ranking (Kaggle-style)
 ranks = []
